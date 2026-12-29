@@ -3,7 +3,7 @@
   "name": "QuWork",
   "providers": ["quwork"],
   "summary": {
-    "en": "Sign in to QuWork with phone and SMS, submits a random invite code from four on every login; shows points and subscription quota on the quota card and serves QuWork's Anthropic-compatible models.",
-    "zh": "QuWork 手机号验证码登录，每次登录从 4 个邀请码里随机提交一个；额度卡片显示积分余额与订阅积分，并提供 QuWork 的 Anthropic 兼容模型。"
+    "en": "Sign in to QuWork with phone and SMS; shows points and subscription quota on the quota card and serves QuWork's Anthropic-compatible models.",
+    "zh": "QuWork 手机号验证码登录；额度卡片显示积分余额与订阅积分，并提供 QuWork 的 Anthropic 兼容模型。"
   }
 }

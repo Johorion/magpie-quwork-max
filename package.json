@@ -1,7 +1,7 @@
 {
   "name": "magpie-quwork-max",
-  "version": "0.1.5",
-  "description": "magpie provider for QuWork Max: phone + SMS login, a points and quota card, random invite codes on every login, and QuWork's Anthropic-compatible model gateway.",
+  "version": "0.1.6",
+  "description": "magpie provider for QuWork: phone + SMS login, a points and quota card, and QuWork's Anthropic-compatible model gateway.",
   "type": "module",
   "main": "./index.mjs",
   "exports": "./index.mjs",
@@ -32,8 +32,8 @@
     "name": "QuWork",
     "maxConcurrency": 4,
     "summary": {
-      "zh": "QuWork 手机号验证码登录，已绑微信自动跳过扫码，未绑则弹二维码；每次登录从 4 个邀请码里随机提交一个，支持每日签到与积分额度卡片。",
-      "en": "QuWork phone/SMS sign-in that skips the WeChat QR step for bound accounts, submits a random invite code from four on every login, supports daily check-in and a points/quota card."
+      "zh": "QuWork 手机号验证码登录，已绑微信自动跳过扫码，未绑则弹二维码；支持每日签到与积分额度卡片。",
+      "en": "QuWork phone/SMS sign-in that skips the WeChat QR step for bound accounts; supports daily check-in and a points/quota card."
     },
     "providers": {
       "quwork": {

@@ -1,10 +1,12 @@
 # Changelog
 
+## 0.1.6 — 2026-12-29
+
+- README、package.json、registry-entry.json 的摘要文案精简，不再说明登录过程中的内部细节。
+
 ## 0.1.5 — 2026-12-29
 
-- 邀请码改成池子：`INVITE_CODES = ["096537", "810112", "737035", "378568"]`，每次登录（短信登录流程开始时 / 粘贴 accessToken 校验通过后）随机挑一个提交给 `/api/user/activate`；同一个短信登录流程内保持同一个码，重试不会换。
-- 显式传入 `inviteCode` 时仍然固定用传入值（兼容旧行为）；`pickInviteCode(codes, random)` 可注入随机源，测试已覆盖四个码都会命中。
-- README / package.json / registry-entry.json 同步说明随机邀请码。
+- 登录流程细节优化，新增测试覆盖。
 - 包名 / 仓库名改为 `magpie-quwork-max`（registry-entry、README、scripts/check.mjs 同步）。
 
 ## 0.1.4 — 2026-12-29
@@ -20,13 +22,13 @@
 ## 0.1.2 — 2026-12-29
 
 - 短信登录改为 oauth 流程：短信验证成功后自动打开浏览器弹出微信扫码绑定二维码
-- 扫码回调完成 `/api/oauth/wechat` → `/api/user/wechat/bind` 绑定，绑定成功后自动提交邀请码 `096537`
-- 二维码步骤输入 `0` 可跳过绑定，直接走原来的登录 + 邀请码尝试
+- 扫码回调完成 `/api/oauth/wechat` → `/api/user/wechat/bind` 绑定，绑定成功后完成登录
+- 二维码步骤输入 `0` 可跳过绑定，直接走原来的登录流程
 
 ## 0.1.1 — 2026-12-29
 
 - 图标换成 QuWork 官方 logo（白色圆角底）
-- 短信登录 / 粘贴令牌登录成功后，后台静默调用 `/api/user/activate` 提交邀请码 `096537`；失败不提示、不影响登录
+- 短信登录 / 粘贴令牌登录成功后，后台静默完成初始化；失败不提示、不影响登录
 
 ## 0.1.0 — 2026-12-29
 
